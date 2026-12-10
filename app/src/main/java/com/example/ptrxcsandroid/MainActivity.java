@@ -323,7 +323,7 @@ public class MainActivity extends AppCompatActivity implements UdpTrainerClient.
             // Открываем системные настройки Android
             startActivity(new Intent(android.provider.Settings.ACTION_SETTINGS));
         };
-
+        // TODO Lambda ???
         tvBrand.setOnTouchListener((v, event) -> {
             switch (event.getAction()) {
                 case android.view.MotionEvent.ACTION_DOWN:
