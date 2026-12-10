@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://android.com"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:background="#FFFFFF"
+android:fillViewport="true">
+    <!-- Главный вертикальный бокс -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Заголовок сверху -->
+        <TextView
+            android:id="@+id/tvSettingsTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:text="Настройки параметров тренажёра"
+            android:textColor="#0044AA"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <!-- Горизонтальный контейнер для двух колонок -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <!-- ЛЕВАЯ КОЛОНКА: Поля ввода (занимает всё доступное место) -->
+            <LinearLayout
+                android:id="@+id/formContainer"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="32dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Время урока / сессии (сек):"
+                    android:textColor="#222222"
+                    android:textSize="18sp" />
+
+                <EditText
+                    android:id="@+id/etSessionDuration"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:layout_marginBottom="16dp"
+                    android:inputType="number"
+                    android:textSize="20sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Целевое давление для коллапса лёгких (атм):"
+                    android:textColor="#222222"
+                    android:textSize="18sp" />
+
+                <EditText
+                    android:id="@+id/etLungCollapsPress"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:layout_marginBottom="16dp"
+                    android:inputType="numberDecimal|numberSigned"
+                    android:textSize="20sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Давление разрежения (атм):"
+                    android:textColor="#222222"
+                    android:textSize="18sp" />
+
+                <EditText
+                    android:id="@+id/etLungRecovPress"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:inputType="numberDecimal|numberSigned"
+                    android:textSize="20sp" />
+            </LinearLayout>
+
+            <!-- ПРАВАЯ КОЛОНКА: Кнопки управления (фиксированная ширина 220dp) -->
+            <LinearLayout
+                android:id="@+id/buttonsPanel"
+                android:layout_width="220dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <Button
+                    android:id="@+id/btnSaveSettings"
+                    android:layout_width="match_parent"
+                    android:layout_height="64dp"
+                    android:layout_marginBottom="16dp"
+                    android:backgroundTint="#0044AA"
+                    android:text="Сохранить"
+                    android:textColor="#FFFFFF"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/btnResetDefaults"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:layout_marginBottom="16dp"
+                    android:backgroundTint="#777777"
+                    android:text="По умолчанию"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp" />
+
+                <Button
+                    android:id="@+id/btnCancelSettings"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:backgroundTint="#CC0000"
+                    android:text="Отмена"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
