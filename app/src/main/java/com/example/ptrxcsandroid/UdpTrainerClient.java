@@ -72,7 +72,7 @@ public class UdpTrainerClient {
     private int currentFrameSeq = -1;
     private int receivedPartsCount = 0;
 
-    // Пункт 2: Пульс каждые 300 мс, чтобы Wi-Fi чип планшета не засыпал
+    // Пункт 2: Пульс каждые 1000 мс, чтобы Wi-Fi чип планшета не засыпал
     private final Runnable keepAliveRunnable = new Runnable() {
         @Override
         public void run() {
@@ -80,7 +80,7 @@ public class UdpTrainerClient {
             if (keepStreamAlive && deviceAddress != null) {
                 sendCommand(CMD_PING);
             }
-            mainHandler.postDelayed(this, 300);
+            mainHandler.postDelayed(this, 1000);
         }
     };
 
